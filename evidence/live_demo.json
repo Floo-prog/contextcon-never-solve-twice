@@ -1,0 +1,78 @@
+{
+  "mode": "live-meko",
+  "datapack_id": "f4a275ac-3882-40e6-816a-f2ada4ff31b2",
+  "conversation_id": "7db3d36e6a0e48969c0669fdf800e8fa",
+  "fix_memory": "664e76d9-bdf0-4b76-b777-0918b859441e",
+  "promote_result": {
+    "inserted_ids": [
+      "664e76d9-bdf0-4b76-b777-0918b859441e"
+    ],
+    "updated_ids": [],
+    "not_found_ids": []
+  },
+  "support_reuse": {
+    "agent": "support",
+    "answer": "[2026-12-12 21:36 UTC] Bug: login loop after password reset. Root cause: stale session cookie not invalidated. Fix: rotate session id on reset and clear cookie. Verified in staging.",
+    "source_memory": "664e76d9-bdf0-4b76-b777-0918b859441e",
+    "learned_by": "coder",
+    "reused": true,
+    "hits": [
+      {
+        "score": 0.637,
+        "id": "664e76d9-bdf0-4b76-b777-0918b859441e",
+        "agent": "coder",
+        "text": "[2026-12-12 21:36 UTC] Bug: login loop after password reset. Root cause: stale session cookie not invalidated. Fix: rotate session id on reset and clear cookie. Verified in staging.",
+        "kind": "memory",
+        "scope": "collective",
+        "tags": [],
+        "uses": 0
+      }
+    ]
+  },
+  "traces": [
+    {
+      "ts": 1797111378.8083596,
+      "agent": "coder",
+      "action": "conversation_create",
+      "detail": {
+        "id": "7db3d36e6a0e48969c0669fdf800e8fa"
+      }
+    },
+    {
+      "ts": 1797111380.5024152,
+      "agent": "coder",
+      "action": "add_memory",
+      "detail": {
+        "id": "664e76d9-bdf0-4b76-b777-0918b859441e",
+        "scope": "private",
+        "kind": "memory"
+      }
+    },
+    {
+      "ts": 1797111382.856197,
+      "agent": "support",
+      "action": "search",
+      "detail": {
+        "query": "customer stuck in login loop after password reset, what fix?",
+        "hits": [
+          "664e76d9-bdf0-4b76-b777-0918b859441e"
+        ]
+      }
+    },
+    {
+      "ts": 1797111384.4960506,
+      "agent": "coder",
+      "action": "promote_to_collective",
+      "detail": {
+        "id": "664e76d9-bdf0-4b76-b777-0918b859441e",
+        "result": {
+          "inserted_ids": [
+            "664e76d9-bdf0-4b76-b777-0918b859441e"
+          ],
+          "updated_ids": [],
+          "not_found_ids": []
+        }
+      }
+    }
+  ]
+}
